@@ -1,6 +1,5 @@
 import React from 'react';
 import App from 'next/app';
-import styled from 'styled-components';
 import { ThemeProvider } from 'styled-components';
 
 import GlobalStyles from '../designsystem/styles/GlobalStyles';
@@ -33,22 +32,14 @@ class MyApp extends App {
                 </Head>
                 <ThemeProvider theme={getTheme('light')}>
                     <GlobalStyles />
-                    {/* <PageContainer> */}
                     <Frame>
                         <Nav />
                         <Component {...pageProps} />
                     </Frame>
-                    {/* </PageContainer> */}
                 </ThemeProvider>
             </>
         );
     }
 }
-
-// const PageContainer = styled.main`
-//     padding: 4rem 0;
-//     max-width: 1200px;
-//     margin: 0 auto;
-// `;
 
 export default MyApp;

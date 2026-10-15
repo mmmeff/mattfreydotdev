@@ -19,15 +19,13 @@ class Nav extends React.PureComponent<Props> {
         return (
             <ThemeProvider theme={getTheme("dark")}>
                 <div className={className}>
-                    <Link href="/" legacyBehavior>
-                        <a>mattfrey.dev</a>
-                    </Link>
+                    <Link href="/">mattfrey.dev</Link>
 
                     <div className="nav__items">
                         {links.map((link, i) => (
                             <React.Fragment key={link[1]}>
-                                <Link href={link[1]} legacyBehavior>
-                                    <a className="nav__link">{link[0]}</a>
+                                <Link href={link[1]} className="nav__link">
+                                    {link[0]}
                                 </Link>
                                 {i < links.length - 1 && " | "}
                             </React.Fragment>

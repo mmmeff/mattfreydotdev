@@ -2,24 +2,15 @@ import React from 'react';
 import styled from 'styled-components';
 import classnames from 'classnames';
 
-interface State {}
+interface Props {
+    className?: string;
+    children?: React.ReactNode;
+}
 
-class Frame extends React.PureComponent<{}, State> {
-    constructor(props: any) {
-        super(props);
-
-        this.state = {
-            bgImage: '/images/bgs/shed_thumb.webp',
-        };
-    }
-
-    componentDidMount() {}
-
-    componentWillUnmount() {}
-
+class Frame extends React.PureComponent<Props> {
     render() {
         return (
-            <div className={classnames((this.props as any).className)}>
+            <div className={classnames(this.props.className)}>
                 <div className="frame__content">
                     <div className="frame__content--inner">
                         {this.props.children}

@@ -37,23 +37,21 @@ export default class Home extends React.PureComponent {
                     </div>
 
                     <div className="content-item content-item--list">
-                        <p>
-                            At the moment, he's learning:
-                            <ul>
-                                <li>
-                                    <DiRust size={30} />
-                                    Rust
-                                </li>
-                                <li>
-                                    <GiMushrooms size={30} />
-                                    Mushroom Foraging &amp; Cultivation
-                                </li>
-                                <li>
-                                    <GiGuitar size={30} />
-                                    Guitar Shredding
-                                </li>
-                            </ul>
-                        </p>
+                        <p>At the moment, he's learning:</p>
+                        <ul>
+                            <li>
+                                <DiRust size={30} />
+                                Rust
+                            </li>
+                            <li>
+                                <GiMushrooms size={30} />
+                                Mushroom Foraging &amp; Cultivation
+                            </li>
+                            <li>
+                                <GiGuitar size={30} />
+                                Guitar Shredding
+                            </li>
+                        </ul>
                     </div>
                 </div>
             </StyledContainer>
