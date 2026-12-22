@@ -10,7 +10,7 @@
         "cicd": "next build"
     },
     "author": "Matthew Frey <matthewfrey118@gmail.com>",
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "packageManager": "pnpm@12.11.2",
     "engines": {
         "node": ">=20.9.0"
